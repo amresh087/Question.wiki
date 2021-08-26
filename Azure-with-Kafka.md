@@ -56,3 +56,33 @@
 - Compile it with Gradle
 
     ```./gradlew jar```
+
+
+
+## First Session
+- As we compiled KAFKA using gradle in this session only, so we are in the KAFKA directory only
+- Let's start zookeeper
+
+    ```bin/zookeeper-server-start.sh config/zookeeper.properties```
+
+## Second Session
+- Switch to root user
+    
+    ```sudo su```
+- Go to KAFKA directory
+    
+    ```cd kafka-2.8.0-src```
+- Let's start kafka broker
+
+    ```bin/kafka-server-start.sh config/server.properties```
+
+## Third session
+- Switch to root user
+    
+    ```sudo su```
+- Go to KAFKA directory
+    
+    ```cd kafka-2.8.0-src```
+- Let's get the list of TOPICs in the kadka
+
+    ```bin/kafka-topics.sh --list --bootstrap-server localhost:9092```
