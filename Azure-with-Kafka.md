@@ -16,50 +16,6 @@
 * Choose the authentication type as Password
 * Define your username and password for the Virtual Machine
 * Click on Review + Create
-
-
-
-## To allow the traffic on port 80 on VM
-* Go to your VM page
-* In the left pane, Click on Networking
-* Click on Add Inbound Rule
-* Under destination port put 8080 and click on Add Button
-
-Install maven
-
-apt-get install maven
-
-Instructions
-
-
-Switch to home directory
-cd /home/<user_name>
-
-
-Get the code cloned
-git clone https://gitlab.com/synechron-elevate4/kafka-producer-lab
-
-
-Change directory to code
-cd kafka-producer-lab
-
-
-If you wish to change the topic name, then you need to edit the controller file (OPTIONAL)
-vi src/main/java/com/thinknyx/kafkademo2/controller/KafkaController.java
-
-
-Run the app using ./mvnw spring-boot:run
-
-
-Now access the application in browser
-
-To produce message url will be
-
-your_vm_ip:8080/kafka/produce?message=SomeMessage
-
-
-Verify the sent messages via consumer using cli, if topic name is different change it
-bin/kafka-console-consumer.sh --topic demo --bootstrap-server localhost:9092 --from-beginning
 * Click on Create Button
 
 
