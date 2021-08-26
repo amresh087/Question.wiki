@@ -148,3 +148,14 @@
 
 - Consume message from a topic with a specific partition
     bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning --partition PARTITION_NO
+ Produce messages using key
+    bin/kafka-console-producer.sh --bootstrap-server localhost:9092 --topic YOUR_TOPIC_NAME --property parse.key=true --property key.separator=":"
+    
+    Messages should be in this order (Key:Msg)
+    After execution of this command, it will prompt you for messages, just send them and at the end once you are done, just Press CTRL + C to halt the process
+
+- Consume the messages 
+    bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning --partition PARTITION_NO
+
+- Consume messages with key printed as well
+    bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning --property print.key=true --partition PARTITION_NO 
