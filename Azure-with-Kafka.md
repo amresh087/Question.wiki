@@ -86,3 +86,26 @@
 - Let's get the list of TOPICs in the kadka
 
     ```bin/kafka-topics.sh --list --bootstrap-server localhost:9092```
+
+
+- Creating a topic
+     bin/kafka-topics.sh --create --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+
+- List the topics
+    bin/kafka-topics.sh --list --bootstrap-server localhost:9092
+
+- Desribe the topic created by you
+    bin/kafka-topics.sh --describe --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+
+- To write some events
+    bin/kafka-console-producer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+    
+    After execution of this command, it will prompt you for messages, just send them and at the end once you are done, just Press CTRL + C to halt the process
+
+- To read the events from beginning
+    bin/kafka-console-consumer.sh --topic demo1 --bootstrap-server localhost:9092 --from-beginning
+
+    Press CTRL + C to halt this
+
+- To delete the topic
+     bin/kafka-topics.sh --delete --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
