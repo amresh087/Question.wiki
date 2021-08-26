@@ -109,3 +109,42 @@
 
 - To delete the topic
      bin/kafka-topics.sh --delete --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+
+
+- To create a topic, if it is not there
+    bin/kafka-topics.sh --create --bootstrap-server localhost:9092 --topic YOUR_TOPIC_NAME --if-not-exists
+
+- To create a topic and specifying number of partitions
+    bin/kafka-topics.sh --create --bootstrap-server localhost:9092 --topic YOUR_TOPIC_NAME --if-not-exists --partitions NO_OF_PARTITIONS
+
+- Produce messages 
+    bin/kafka-console-producer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+    
+    After execution of this command, it will prompt you for messages, just send them and at the end once you are done, just Press CTRL + C to halt the process
+
+- Consume Messages from the topic with multiple partitions
+    bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning
+
+    Press CTRL + C to halt this
+
+- Consume message from a topic with a specific partition
+    bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning --partition PARTITION_NO
+
+- Altering the topic
+    bin/kafka-topics.sh --alter --bootstrap-server localhost:9092 --topic YOUR_TOPIC_NAME --partitions NO_OF_PARTITIONS
+
+- Describe topic to verify change
+    bin/kafka-topics.sh --describe --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+
+- Produce messages 
+    bin/kafka-console-producer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092
+    
+    After execution of this command, it will prompt you for messages, just send them and at the end once you are done, just Press CTRL + C to halt the process
+
+- Consume Messages from the altered topic 
+    bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning
+
+    Press CTRL + C to halt this
+
+- Consume message from a topic with a specific partition
+    bin/kafka-console-consumer.sh --topic YOUR_TOPIC_NAME --bootstrap-server localhost:9092 --from-beginning --partition PARTITION_NO
