@@ -1,4 +1,4 @@
 
+<iframe src="https://github.com/amresh087/Question/blob/master/OpenShift-Presentation.pdf"> bb</iframe>
 
-
-<a href="https://github.com/amresh087/Question/blob/master/OpenShift-Presentation.pdf" class="image fit" >Openshift PDF</a>
+<a href="" class="image fit" >Openshift PDF</a>
