@@ -33,7 +33,6 @@
 
 > *  https://www.udemy.com/course/automate-tests-using-selenium-webdriver-with-java-cucumber/
 		
-
 **Jmeter 🔢**	https://www.toolsqa.com/jmeter/introduction-to-jmeter/
 
 > * https://www.udemy.com/course/basic-to-expert-jmeter/learn/lecture/12405712#overview
@@ -48,18 +47,15 @@
 
 > * Any java version certification counts. Preferably- https://education.oracle.com/java-se-17-developer/pexam_1Z0-829
 
-
 **Junits 🔢**	https://www.udemy.com/course/junit5-for-beginners/
 
 > *  https://www.udemy.com/course/learn-unit-testing-with-spring-boot/
-
 
 **Spring Boot 🔢**	https://www.udemy.com/course/springbootfundamentals/
 
 > *  https://www.udemy.com/course/microservices-with-spring-cloud/
 
 >  * https://www.vmware.com/learning/certification/spring-certified-pro.html
-
 
 **Camel 🔢**	https://www.udemy.com/course/apache-camel-framework-with-spring-boot/
 
@@ -69,7 +65,7 @@
 
 > * https://www.udemy.com/course/kafka-fundamentals-for-java-developers/
 
-> * Confluent Certified Developer for Apache Kafka®
+### Confluent Certified Developer for Apache Kafka®
 
 **Kafka Streams 🔢** https://www.udemy.com/course/kafka-streams/
 
@@ -87,12 +83,11 @@
 
 **MQ 🔢** https://developer.ibm.com/learningpaths/ibm-mq-badge/
 
- **Containers/Docker 🔢** https://www.udemy.com/course/learn-docker/
+**Containers/Docker 🔢** https://www.udemy.com/course/learn-docker/
 
 > * https://www.udemy.com/course/docker-for-java-developers/
 
 > * https://www.udemy.com/course/docker-and-kubernetes-the-complete-developers-guide/
-
 
 **Openshift/Kubernetes 🔢**	https://www.udemy.com/course/learn-kubernetes/
 
@@ -100,8 +95,7 @@
 
 > * https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
 
-
-**Javascript 🔢**	https://www.udemy.com/course/learn-javascript-online/
+**Javascript 🔢** https://www.udemy.com/course/learn-javascript-online/
 
 > * https://www.udemy.com/course/asynchronous-javascript-promises-callbacks-async-await/
 
@@ -118,7 +112,6 @@
 > * https://www.udemy.com/course/angular-2-and-nodejs-the-practical-guide/
 
 > * "Any NodeJs certification shoul do. https://training.linuxfoundation.org/training/nodejs-application-development-lfw211/"
-
 
 **Angular Testing 🔢**	https://www.udemy.com/course/cypress-web-automation-testing-from-zero-to-hero/
 
@@ -163,7 +156,6 @@
 >* https://www.udemy.com/course/aws-machine-learning
 
 >* https://aws.amazon.com/certification/certified-machine-learning-specialty/
-
 
 **Linux	🔢** https://www.udemy.com/course/practical-linux-command-line/
 
