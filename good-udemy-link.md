@@ -171,8 +171,8 @@
 
 **Linux	🔢** https://www.udemy.com/course/practical-linux-command-line/
 
-> *https://www.udemy.com/course/linux-mastery/
+>* https://www.udemy.com/course/linux-mastery/
 
 **Datadog 🔢** https://www.udemy.com/course/ready-for-production-with-spring-boot-actuator/
 
-> *https://www.udemy.com/course/datadog-performance-monitoring-tool-from-zero-to-hero/
+>* https://www.udemy.com/course/datadog-performance-monitoring-tool-from-zero-to-hero/
