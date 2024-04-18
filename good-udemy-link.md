@@ -126,47 +126,43 @@
 
 **MongoDB 🔢** https://www.udemy.com/course/introduction-to-the-mongodb/
 
-> * https://www.udemy.com/course/mongodb-with-spring-boot-spring-data-mongorepository-mlab-cloudfoundry/
+>* https://www.udemy.com/course/mongodb-with-spring-boot-spring-data-mongorepository-mlab-cloudfoundry/
 
-> * https://learn.mongodb.com/courses/mongodb-associate-developer-exam-java
+>* https://learn.mongodb.com/courses/mongodb-associate-developer-exam-java
 
 **AWS 🔢** https://www.udemy.com/course/aws-essentials-z/
 
-> * "https://www.udemy.com/course/aws-certified-developer-associate-dva-c01/
-
->          or 
+>* "https://www.udemy.com/course/aws-certified-developer-associate-dva-c01/  or 
 
 > https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c04/"
 
-> * https://aws.amazon.com/certification/certified-developer-associate
-
-> or 
+> * https://aws.amazon.com/certification/certified-developer-associate  or 
 
 > https://aws.amazon.com/certification/certified-solutions-architect-associate
 
-> *S4	https://www.udemy.com/course/aws-s4-be-the-best/
+>* S4	https://www.udemy.com/course/aws-s4-be-the-best/
 
-> *Athena https://www.udemy.com/course/aws-s4-be-the-best/
+>* Athena https://www.udemy.com/course/aws-s4-be-the-best/
 
-> *AWS PostGres Aurora RDS  https://www.udemy.com/course/mastering-amazon-aurora-rds-aws-2024/
+>* AWS PostGres Aurora RDS  https://www.udemy.com/course/mastering-amazon-aurora-rds-aws-2024/
 
-> *AWS API Gateway  https://www.udemy.com/course/build-apis-with-amazon-api-gateway/
+>* AWS API Gateway  https://www.udemy.com/course/build-apis-with-amazon-api-gateway/
 	
-> *OpenSerach https://www.udemy.com/course/elasticsearch-complete-guide/
+>* OpenSerach https://www.udemy.com/course/elasticsearch-complete-guide/
 
-> *AWS Lambda https://www.udemy.com/course/aws-lambda-a-practical-guide/
+>* AWS Lambda https://www.udemy.com/course/aws-lambda-a-practical-guide/
 
 **Python 🔢** https://www.udemy.com/course/python-for-absolute-beginners-u/ 
 
-> *https://www.udemy.com/course/the-complete-python-developer-certification-course/
+>* https://www.udemy.com/course/the-complete-python-developer-certification-course/
 
-> *https://pythoninstitute.org/pcep
+>* https://pythoninstitute.org/pcep
 
 **Machine Learning 🔢** https://www.udemy.com/course/machine-learning-python-level-1/
 
-> *https://www.udemy.com/course/aws-machine-learning
+>* https://www.udemy.com/course/aws-machine-learning
 
-> *https://aws.amazon.com/certification/certified-machine-learning-specialty/
+>* https://aws.amazon.com/certification/certified-machine-learning-specialty/
 
 
 **Linux	🔢** https://www.udemy.com/course/practical-linux-command-line/
