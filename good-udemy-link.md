@@ -8,61 +8,55 @@
 
 **MQ 🔢**  https://developer.ibm.com/learningpaths/ibm-mq-badge/
 
-**Containers/Docker 🔢** https://marketaxess.udemy.com/course/learn-docker/
+**Containers/Docker 🔢** https://www.udemy.com/course/learn-docker/
 
-**Openshift/Kubernetes	🔢** https://marketaxess.udemy.com/course/learn-kubernetes/
+**Openshift/Kubernetes	🔢** https://www.udemy.com/course/learn-kubernetes/
 
-**MongoDB 🔢**	https://marketaxess.udemy.com/course/introduction-to-the-mongodb/
+**MongoDB 🔢**	https://www.udemy.com/course/introduction-to-the-mongodb/
 
 **AWS 🔢** https://www.udemy.com/course/aws-essentials-z/
 
 > **1 🔢** https://www.udemy.com/course/aws-certified-cloud-practitioner-new/
 
-> **2 🔢**	https://aws.amazon.com/certification/certified-cloud-practitioner
+> **2 🔢** https://aws.amazon.com/certification/certified-cloud-practitioner
 
-**Java 🔢**	https://marketaxess.udemy.com/course/java-for-testers-dmitry/
+**Java 🔢** https://www.udemy.com/course/java-for-testers-dmitry/
 		
 
 **Selenium  🔢**  https://www.toolsqa.com/selenium-tutorial/
-> **1 🔢**	https://marketaxess.udemy.com/course/selenium-with-java/
+
+> **1 🔢**	https://www.udemy.com/course/selenium-with-java/
 
 > **2 🔢**	https://isqi.org/en/54-a4q-certified-selenium-tester-foundation.html?SubmitCurrency=1&id_currency=4
 
 **Cucumber  🔢**  https://www.toolsqa.com/cucumber-tutorial/
 
-> **1 🔢**  https://marketaxess.udemy.com/course/automate-tests-using-selenium-webdriver-with-java-cucumber/
+> **1 🔢**  https://www.udemy.com/course/automate-tests-using-selenium-webdriver-with-java-cucumber/
 		
-
 
 **Jmeter 🔢**	https://www.toolsqa.com/jmeter/introduction-to-jmeter/
 
-**1 🔢** https://marketaxess.udemy.com/course/basic-to-expert-jmeter/learn/lecture/12405712#overview
+**1 🔢** https://www.udemy.com/course/basic-to-expert-jmeter/learn/lecture/12405712#overview
 
 **Linux 🔢**	https://www.udemy.com/course/practical-linux-command-line/
-
-
 		
-### Development Engineers
-		
+### Development Engineers		
 
-**Java17 🔢**	https://marketaxess.udemy.com/course/thinking-beyond-java-8/
+**Java17 🔢**	https://www.udemy.com/course/thinking-beyond-java-8/
 
-> **1 🔢**	https://marketaxess.udemy.com/course/java-application-performance-and-memory-management/
+> **1 🔢**	https://www.udemy.com/course/java-application-performance-and-memory-management/
 
-> **2 🔢**	"Any java version certification counts.
-
-> **3 🔢** Preferably- https://education.oracle.com/java-se-17-developer/pexam_1Z0-829 "
+> **2 🔢** Any java version certification counts. Preferably- https://education.oracle.com/java-se-17-developer/pexam_1Z0-829
 
 
+**Junits 🔢**	https://www.udemy.com/course/junit5-for-beginners/
 
-**Junits 🔢**	https://marketaxess.udemy.com/course/junit5-for-beginners/
-
-> **1 🔢**	https://marketaxess.udemy.com/course/learn-unit-testing-with-spring-boot/
+> **1 🔢**	https://www.udemy.com/course/learn-unit-testing-with-spring-boot/
 
 
 **Spring Boot 🔢**	https://www.udemy.com/course/springbootfundamentals/
 
-> **1 🔢**	https://marketaxess.udemy.com/course/microservices-with-spring-cloud/
+> **1 🔢**	https://www.udemy.com/course/microservices-with-spring-cloud/
 
 > **2 🔢**	https://www.vmware.com/learning/certification/spring-certified-pro.html
 
@@ -71,16 +65,16 @@
 
 **Drools 🔢**	https://www.udemy.com/course/master-drools/
 
-**Kafka 🔢**	https://marketaxess.udemy.com/course/apache-kafka-for-beginners/
+**Kafka 🔢**	https://www.udemy.com/course/apache-kafka-for-beginners/
 
 > **1 🔢**	https://www.udemy.com/course/kafka-fundamentals-for-java-developers/
 
-> **2 🔢**	Confluent Certified Developer for Apache Kafka®
+> **2 🔢** Confluent Certified Developer for Apache Kafka®
 
 
-**Kafka Streams 🔢**	https://www.udemy.com/course/kafka-streams/
+**Kafka Streams 🔢** https://www.udemy.com/course/kafka-streams/
 
-> **1 🔢** https://marketaxess.udemy.com/course/kafka-streams-real-time-stream-processing-master-class/
+> **1 🔢** https://www.udemy.com/course/kafka-streams-real-time-stream-processing-master-class/
 
 **Kafka Connector 🔢**	https://www.udemy.com/course/kafka-connect/
 
@@ -94,16 +88,16 @@
 
 **MQ 🔢** https://developer.ibm.com/learningpaths/ibm-mq-badge/
 
- **Containers/Docker 🔢** https://marketaxess.udemy.com/course/learn-docker/
+ **Containers/Docker 🔢** https://www.udemy.com/course/learn-docker/
 
-> **1 🔢** https://marketaxess.udemy.com/course/docker-for-java-developers/
+> **1 🔢** https://www.udemy.com/course/docker-for-java-developers/
 
 > **2 🔢** https://www.udemy.com/course/docker-and-kubernetes-the-complete-developers-guide/
 
 
-**Openshift/Kubernetes 🔢**	https://marketaxess.udemy.com/course/learn-kubernetes/
+**Openshift/Kubernetes 🔢**	https://www.udemy.com/course/learn-kubernetes/
 
-> **1 🔢** https://marketaxess.udemy.com/course/openshift-for-developers/
+> **1 🔢** https://www.udemy.com/course/openshift-for-developers/
 
 > **2 🔢** https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
 
@@ -131,7 +125,7 @@
 
 > **1 🔢** https://www.udemy.com/course/angular-testing-course/
 
-**MongoDB 🔢** https://marketaxess.udemy.com/course/introduction-to-the-mongodb/
+**MongoDB 🔢** https://www.udemy.com/course/introduction-to-the-mongodb/
 
 > **1 🔢** https://www.udemy.com/course/mongodb-with-spring-boot-spring-data-mongorepository-mlab-cloudfoundry/
 
@@ -162,19 +156,19 @@
 
 **AWS Open Search AWS Immersion Day Training 🔢**
 	
-> **OpenSerach 🔢** https://marketaxess.udemy.com/course/elasticsearch-complete-guide/
+> **OpenSerach 🔢** https://www.udemy.com/course/elasticsearch-complete-guide/
 
 > **AWS Lambda 🔢** https://www.udemy.com/course/aws-lambda-a-practical-guide/
 
 **Python 🔢** https://www.udemy.com/course/python-for-absolute-beginners-u/ 
 
-> **1 🔢** https://marketaxess.udemy.com/course/the-complete-python-developer-certification-course/
+> **1 🔢** https://www.udemy.com/course/the-complete-python-developer-certification-course/
 
 > **2 🔢** https://pythoninstitute.org/pcep
 
-**Machine Learning 🔢** https://marketaxess.udemy.com/course/machine-learning-python-level-1/
+**Machine Learning 🔢** https://www.udemy.com/course/machine-learning-python-level-1/
 
-> **1 🔢** https://marketaxess.udemy.com/course/aws-machine-learning
+> **1 🔢** https://www.udemy.com/course/aws-machine-learning
 
 > **2 🔢** https://aws.amazon.com/certification/certified-machine-learning-specialty/
 
@@ -183,6 +177,6 @@
 
 > **1 🔢** https://www.udemy.com/course/linux-mastery/
 
-**Datadog 🔢** https://marketaxess.udemy.com/course/ready-for-production-with-spring-boot-actuator/
+**Datadog 🔢** https://www.udemy.com/course/ready-for-production-with-spring-boot-actuator/
 
 > **1 🔢** https://www.udemy.com/course/datadog-performance-monitoring-tool-from-zero-to-hero/
