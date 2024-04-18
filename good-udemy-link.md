@@ -16,27 +16,27 @@
 
 **AWS 🔢** https://www.udemy.com/course/aws-essentials-z/
 
-> **1 🔢** https://www.udemy.com/course/aws-certified-cloud-practitioner-new/
+> * https://www.udemy.com/course/aws-certified-cloud-practitioner-new/
 
-> **2 🔢** https://aws.amazon.com/certification/certified-cloud-practitioner
+> * https://aws.amazon.com/certification/certified-cloud-practitioner
 
 **Java 🔢** https://www.udemy.com/course/java-for-testers-dmitry/
 		
 
 **Selenium  🔢**  https://www.toolsqa.com/selenium-tutorial/
 
-> **1 🔢**	https://www.udemy.com/course/selenium-with-java/
+> *	https://www.udemy.com/course/selenium-with-java/
 
-> **2 🔢**	https://isqi.org/en/54-a4q-certified-selenium-tester-foundation.html?SubmitCurrency=1&id_currency=4
+> *	https://isqi.org/en/54-a4q-certified-selenium-tester-foundation.html?SubmitCurrency=1&id_currency=4
 
 **Cucumber  🔢**  https://www.toolsqa.com/cucumber-tutorial/
 
-> **1 🔢**  https://www.udemy.com/course/automate-tests-using-selenium-webdriver-with-java-cucumber/
+> *  https://www.udemy.com/course/automate-tests-using-selenium-webdriver-with-java-cucumber/
 		
 
 **Jmeter 🔢**	https://www.toolsqa.com/jmeter/introduction-to-jmeter/
 
-**1 🔢** https://www.udemy.com/course/basic-to-expert-jmeter/learn/lecture/12405712#overview
+> * https://www.udemy.com/course/basic-to-expert-jmeter/learn/lecture/12405712#overview
 
 **Linux 🔢**	https://www.udemy.com/course/practical-linux-command-line/
 		
@@ -44,21 +44,21 @@
 
 **Java17 🔢**	https://www.udemy.com/course/thinking-beyond-java-8/
 
-> **1 🔢**	https://www.udemy.com/course/java-application-performance-and-memory-management/
+> * https://www.udemy.com/course/java-application-performance-and-memory-management/
 
-> **2 🔢** Any java version certification counts. Preferably- https://education.oracle.com/java-se-17-developer/pexam_1Z0-829
+> * Any java version certification counts. Preferably- https://education.oracle.com/java-se-17-developer/pexam_1Z0-829
 
 
 **Junits 🔢**	https://www.udemy.com/course/junit5-for-beginners/
 
-> **1 🔢**	https://www.udemy.com/course/learn-unit-testing-with-spring-boot/
+> *  https://www.udemy.com/course/learn-unit-testing-with-spring-boot/
 
 
 **Spring Boot 🔢**	https://www.udemy.com/course/springbootfundamentals/
 
-> **1 🔢**	https://www.udemy.com/course/microservices-with-spring-cloud/
+> *  https://www.udemy.com/course/microservices-with-spring-cloud/
 
-> **2 🔢**	https://www.vmware.com/learning/certification/spring-certified-pro.html
+>  * https://www.vmware.com/learning/certification/spring-certified-pro.html
 
 
 **Camel 🔢**	https://www.udemy.com/course/apache-camel-framework-with-spring-boot/
@@ -67,14 +67,13 @@
 
 **Kafka 🔢**	https://www.udemy.com/course/apache-kafka-for-beginners/
 
-> **1 🔢**	https://www.udemy.com/course/kafka-fundamentals-for-java-developers/
+> * https://www.udemy.com/course/kafka-fundamentals-for-java-developers/
 
-> **2 🔢** Confluent Certified Developer for Apache Kafka®
-
+> * Confluent Certified Developer for Apache Kafka®
 
 **Kafka Streams 🔢** https://www.udemy.com/course/kafka-streams/
 
-> **1 🔢** https://www.udemy.com/course/kafka-streams-real-time-stream-processing-master-class/
+> * https://www.udemy.com/course/kafka-streams-real-time-stream-processing-master-class/
 
 **Kafka Connector 🔢**	https://www.udemy.com/course/kafka-connect/
 
@@ -90,44 +89,44 @@
 
  **Containers/Docker 🔢** https://www.udemy.com/course/learn-docker/
 
-> **1 🔢** https://www.udemy.com/course/docker-for-java-developers/
+> * https://www.udemy.com/course/docker-for-java-developers/
 
-> **2 🔢** https://www.udemy.com/course/docker-and-kubernetes-the-complete-developers-guide/
+> * https://www.udemy.com/course/docker-and-kubernetes-the-complete-developers-guide/
 
 
 **Openshift/Kubernetes 🔢**	https://www.udemy.com/course/learn-kubernetes/
 
-> **1 🔢** https://www.udemy.com/course/openshift-for-developers/
+> * https://www.udemy.com/course/openshift-for-developers/
 
-> **2 🔢** https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
+> * https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
 
 
 **Javascript 🔢**	https://www.udemy.com/course/learn-javascript-online/
 
-> **1 🔢** https://www.udemy.com/course/asynchronous-javascript-promises-callbacks-async-await/
+> * https://www.udemy.com/course/asynchronous-javascript-promises-callbacks-async-await/
 
-> **2 🔢** https://www.udemy.com/course/es7-bootcamp-next-generation-javascript/
+> * https://www.udemy.com/course/es7-bootcamp-next-generation-javascript/
 
 **AngularJS 🔢** https://www.udemy.com/course/complete-angular-14-course-learn-frontend-development/
 
-> **1 🔢** https://www.udemy.com/course/angular-course/
+> * https://www.udemy.com/course/angular-course/
 
-> **2 🔢** https://www.angulartraining.com/angular-certification.html
+> * https://www.angulartraining.com/angular-certification.html
 
 **NodeJS 🔢** https://www.udemy.com/course/node-js-mongo-db-2018
 
-> **1 🔢** https://www.udemy.com/course/angular-2-and-nodejs-the-practical-guide/
+> * https://www.udemy.com/course/angular-2-and-nodejs-the-practical-guide/
 
-> **2 🔢** "Any NodeJs certification shoul do. https://training.linuxfoundation.org/training/nodejs-application-development-lfw211/"
+> * "Any NodeJs certification shoul do. https://training.linuxfoundation.org/training/nodejs-application-development-lfw211/"
 
 
 **Angular Testing 🔢**	https://www.udemy.com/course/cypress-web-automation-testing-from-zero-to-hero/
 
-> **1 🔢** https://www.udemy.com/course/angular-testing-course/
+> * https://www.udemy.com/course/angular-testing-course/
 
 **MongoDB 🔢** https://www.udemy.com/course/introduction-to-the-mongodb/
 
-> **1 🔢** https://www.udemy.com/course/mongodb-with-spring-boot-spring-data-mongorepository-mlab-cloudfoundry/
+> * https://www.udemy.com/course/mongodb-with-spring-boot-spring-data-mongorepository-mlab-cloudfoundry/
 
 > **2 🔢** https://learn.mongodb.com/courses/mongodb-associate-developer-exam-java
 
