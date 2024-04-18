@@ -148,13 +148,9 @@
 
 > **Athena 🔢** https://www.udemy.com/course/aws-s4-be-the-best/
 
-**AWS PostGres Aurora AWS Immersion Day Training🔢** 
-
-> **RDS 🔢** https://www.udemy.com/course/mastering-amazon-aurora-rds-aws-2024/
+> **AWS PostGres Aurora RDS 🔢** https://www.udemy.com/course/mastering-amazon-aurora-rds-aws-2024/
 
 > **AWS API Gateway 🔢** https://www.udemy.com/course/build-apis-with-amazon-api-gateway/
-
-**AWS Open Search AWS Immersion Day Training 🔢**
 	
 > **OpenSerach 🔢** https://www.udemy.com/course/elasticsearch-complete-guide/
 
