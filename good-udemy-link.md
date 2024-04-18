@@ -138,7 +138,7 @@
 
 > https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c04/"
 
-> * "https://aws.amazon.com/certification/certified-developer-associate
+> * https://aws.amazon.com/certification/certified-developer-associate
 
 > or 
 
@@ -158,21 +158,21 @@
 
 **Python 🔢** https://www.udemy.com/course/python-for-absolute-beginners-u/ 
 
-> * https://www.udemy.com/course/the-complete-python-developer-certification-course/
+> *https://www.udemy.com/course/the-complete-python-developer-certification-course/
 
-> * https://pythoninstitute.org/pcep
+> *https://pythoninstitute.org/pcep
 
 **Machine Learning 🔢** https://www.udemy.com/course/machine-learning-python-level-1/
 
-> * https://www.udemy.com/course/aws-machine-learning
+> *https://www.udemy.com/course/aws-machine-learning
 
-> * https://aws.amazon.com/certification/certified-machine-learning-specialty/
+> *https://aws.amazon.com/certification/certified-machine-learning-specialty/
 
 
 **Linux	🔢** https://www.udemy.com/course/practical-linux-command-line/
 
-> * https://www.udemy.com/course/linux-mastery/
+> *https://www.udemy.com/course/linux-mastery/
 
 **Datadog 🔢** https://www.udemy.com/course/ready-for-production-with-spring-boot-actuator/
 
-> * https://www.udemy.com/course/datadog-performance-monitoring-tool-from-zero-to-hero/
+> *https://www.udemy.com/course/datadog-performance-monitoring-tool-from-zero-to-hero/
