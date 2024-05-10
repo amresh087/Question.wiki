@@ -24,10 +24,6 @@ https://dip-mazumder.medium.com/optimize-microservices-with-high-read-load-cqrs-
 
 ### [More Explanation of CQRS](https://www.youtube.com/watch?v=fzGZPf0FMao)
 
-### Read write caching
-
-https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selection-of-several-cache-read-write-strategies-1f5df34f26d7
-
 ### Saga pattern [Answer](https://www.youtube.com/watch?v=aOen1-pQLZg) 
 <img width="595" alt="image" src="https://github.com/amresh087/Question/assets/14867564/359ea644-c746-49a2-901f-a1f275a61b7e">
 
@@ -44,5 +40,10 @@ https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selec
 <img width="198" alt="image" src="https://github.com/amresh087/Question/assets/14867564/684e327c-a61f-4a03-b91c-78b3bc2e7322">
 
 <img width="421" alt="image" src="https://github.com/amresh087/Question/assets/14867564/8a8ed1cf-e2e0-4544-9d7f-bc2b40fe811f">
+
+### Read write caching
+
+https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selection-of-several-cache-read-write-strategies-1f5df34f26d7
+
 
 Diff between Future and Completable
