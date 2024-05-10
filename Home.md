@@ -41,9 +41,7 @@ https://dip-mazumder.medium.com/optimize-microservices-with-high-read-load-cqrs-
 
 <img width="421" alt="image" src="https://github.com/amresh087/Question/assets/14867564/8a8ed1cf-e2e0-4544-9d7f-bc2b40fe811f">
 
-### Read write caching
-
-https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selection-of-several-cache-read-write-strategies-1f5df34f26d7
+### Read write caching [Answer](https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selection-of-several-cache-read-write-strategies-1f5df34f26d7)
 
 
 Diff between Future and Completable
