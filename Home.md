@@ -5,10 +5,10 @@
 https://www.sayonetech.com/blog/bounded-context-microservices/
 
 
-1. DDD (Domain Driven Design pattern)
+### DDD (Domain Driven Design pattern)
 <img width="478" alt="image" src="https://github.com/amresh087/Question/assets/14867564/fbce78ff-5f2a-4a07-aa99-3a90e3e0d8f7">
 
-2. Bounded Context
+### Bounded Context
 <img width="493" alt="image" src="https://github.com/amresh087/Question/assets/14867564/64586a51-5bd8-4270-8ee4-cba660bfb760">
 
 <img width="440" alt="image" src="https://github.com/amresh087/Question/assets/14867564/acb48afa-11ea-4ebf-8c7c-a29a74956c35">
