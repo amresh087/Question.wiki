@@ -43,5 +43,7 @@ https://dip-mazumder.medium.com/optimize-microservices-with-high-read-load-cqrs-
 
 ### Read write caching [Answer](https://www.enjoyalgorithms.com/blog/cache-aside-caching-strategy)
 
+### Distributed caching [Answer](https://www.youtube.com/watch?v=RtOyBwBICRs)
+
 
 Diff between Future and Completable
