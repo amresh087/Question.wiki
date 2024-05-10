@@ -33,4 +33,10 @@ https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selec
 
 ### 2Phase, 3Phase commit [More Explanation](https://www.youtube.com/watch?v=ET_DnJgfplY)
 
+## 2 Phase commit
+
+<img width="214" alt="image" src="https://github.com/amresh087/Question/assets/14867564/3aa2d3a5-d59d-4e37-872c-4792828efccb">
+
+<img width="399" alt="image" src="https://github.com/amresh087/Question/assets/14867564/843a81cd-5470-490b-a495-8924c8045ad6">
+
 Diff between Future and Completable
