@@ -20,6 +20,10 @@ https://www.sayonetech.com/blog/bounded-context-microservices/
 
 https://dip-mazumder.medium.com/optimize-microservices-with-high-read-load-cqrs-design-pattern-0c53793179e3
 
+<img width="611" alt="image" src="https://github.com/amresh087/Question/assets/14867564/cb61e694-a2ad-42cd-b961-4a157cc1c286">
+
+### [More Explanation of CQRS](https://www.youtube.com/watch?v=fzGZPf0FMao)
+
 ### Read write caching
 
 https://levelup.gitconnected.com/cache-series-advantages-disadvantages-and-selection-of-several-cache-read-write-strategies-1f5df34f26d7
