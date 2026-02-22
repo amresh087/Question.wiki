@@ -1,13 +1,3 @@
-<h1>Introduction to Data Science</h1>
-
-<h2>Course Overview</h2>
-<ul>
-    <li>Introduction to Data Science</li>
-    <li>Discussion on Course Curriculum</li>
-</ul>
-
-<h2>Introduction to Programming</h2>
-
 <h3>Python Basics</h3>
 <ul>
     <li>Introduction to Python: Installation and Running
