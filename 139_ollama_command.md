@@ -26,3 +26,20 @@ To redirect to the main terminal - Ctrl + A + D. MAc ---> Ctrl+A
 `ollama pull qwen3.5:9b`
 
 `ollama run qwen3.5:9b --verbose`
+
+
+
+
+
+open tunnel
+
+
+wget https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+chmod +x cloudflared-linux-amd64
+mv cloudflared-linux-amd64 /usr/local/bin/cloudflared
+
+
+cloudflared --version
+
+
+cloudflared tunnel --url http://localhost:11434
