@@ -43,3 +43,10 @@ cloudflared --version
 
 
 cloudflared tunnel --url http://localhost:11434
+
+
+nohup bash -c 'OLLAMA_HOST=0.0.0.0:11434 ollama serve' > ollama.log 2>&1 &
+
+
+pkill ollama
+
