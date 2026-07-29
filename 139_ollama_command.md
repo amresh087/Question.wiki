@@ -2,7 +2,7 @@
 1. This step converts Colab from a normal notebook to Linux terminal mode, where you can run system-level commands.
 
 `!pip install colab-xterm`
-`%load_ext colabxterm``
+`%load_ext colabxterm`
 `%xterm`
 
 2. Here we install basic tools that help with background processes and file handling.
