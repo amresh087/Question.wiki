@@ -13,7 +13,7 @@
 
 To open a second terminal - Screen
 
-To redirect to the main terminal - Ctrl + A + D
+To redirect to the main terminal - Ctrl + A + D. MAc ---> Ctrl+A
 
 3. In this step, you install Ollama and start its server to run the AI ​​models.
 
